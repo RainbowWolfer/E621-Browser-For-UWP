@@ -1,3 +1,5 @@
+> 🚀 **Looking for a faster, modern desktop version?** Check out **[Yiff Browser](https://github.com/RainbowWolfer/YiffBrowser)** — my brand-new .NET 10 WPF successor supporting E621, E926, E6AI, Floofgens, and Blep.art!
+
 # E621 Browser For UWP
 
 ## Microsoft Store
